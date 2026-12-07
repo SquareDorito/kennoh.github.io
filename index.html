@@ -63,7 +63,7 @@
     }
 
     .container {
-      max-width: 700px;
+      max-width: 820px;
       margin: 0 auto;
     }
 
@@ -162,26 +162,33 @@
     /* Project Cards */
     .projects {
       display: grid;
-      gap: 1.1rem;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.15rem;
     }
 
     .card {
       position: relative;
-      display: block;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
       text-decoration: none;
       color: var(--ink);
       background: var(--paper);
       border: 2.5px solid #18181b;
       border-radius: 14px;
-      padding: 1.15rem 1.3rem;
+      padding: 1.15rem 1.25rem;
       box-shadow: 4px 4px 0 var(--shadow);
       transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
     }
 
     .card:nth-child(1) { transform: rotate(-0.5deg); }
     .card:nth-child(2) { transform: rotate(0.55deg); }
-    .card:nth-child(3) { transform: rotate(-0.4deg); }
-    .card:nth-child(4) { transform: rotate(0.45deg); }
+    .card:nth-child(3) { transform: rotate(0.4deg); }
+    .card:nth-child(4) { transform: rotate(-0.45deg); }
+    .card:nth-child(5) { transform: rotate(-0.4deg); }
+    .card:nth-child(6) { transform: rotate(0.5deg); }
+    .card:nth-child(7) { transform: rotate(0.45deg); }
+    .card:nth-child(8) { transform: rotate(-0.5deg); }
 
     .card:hover {
       transform: rotate(0deg) translate(-2px, -3px);
@@ -215,10 +222,14 @@
       flex-shrink: 0;
     }
 
-    .card:nth-child(1) .swatch { background: var(--sticker-orange); }
-    .card:nth-child(2) .swatch { background: var(--sticker-pink); }
-    .card:nth-child(3) .swatch { background: var(--sticker-blue); }
-    .card:nth-child(4) .swatch { background: var(--sticker-mint); }
+    .card:nth-child(1) .swatch { background: var(--sticker-lavender); }
+    .card:nth-child(2) .swatch { background: var(--sticker-orange); }
+    .card:nth-child(3) .swatch { background: var(--sticker-mint); }
+    .card:nth-child(4) .swatch { background: var(--sticker-yellow); }
+    .card:nth-child(5) .swatch { background: var(--sticker-blue); }
+    .card:nth-child(6) .swatch { background: var(--sticker-pink); }
+    .card:nth-child(7) .swatch { background: var(--sticker-orange); }
+    .card:nth-child(8) .swatch { background: var(--sticker-mint); }
 
     .card-title {
       font-weight: 700;
@@ -293,7 +304,7 @@
     }
 
     .footer-inner {
-      max-width: 700px;
+      max-width: 820px;
       margin: 0 auto;
       display: flex;
       justify-content: space-between;
@@ -326,6 +337,12 @@
       box-shadow: 3px 3px 0 var(--shadow);
     }
 
+    @media (max-width: 620px) {
+      .projects {
+        grid-template-columns: 1fr;
+      }
+    }
+
     @media (max-width: 520px) {
       body { padding: 2rem 1rem 6rem; }
     }
@@ -353,6 +370,58 @@
     <section aria-labelledby="projects-heading">
       <h2 id="projects-heading" class="section-label">Side Projects</h2>
       <div class="projects">
+        <a class="card" href="https://world-lens.kennoh.xyz" target="_blank" rel="noopener noreferrer">
+          <div class="card-top">
+            <div class="card-title-wrap">
+              <span class="swatch" aria-hidden="true"></span>
+              <span class="card-title">World-Lens</span>
+            </div>
+            <span class="card-arrow">↗</span>
+          </div>
+          <p class="card-desc">
+            Interactive post-training &amp; mechanistic interpretability workbench for discrete world models.
+          </p>
+        </a>
+
+        <a class="card" href="https://hoopbit.kennoh.xyz" target="_blank" rel="noopener noreferrer">
+          <div class="card-top">
+            <div class="card-title-wrap">
+              <span class="swatch" aria-hidden="true"></span>
+              <span class="card-title">HOOPBIT.TV</span>
+            </div>
+            <span class="card-arrow">↗</span>
+          </div>
+          <p class="card-desc">
+            Live NBA games &amp; replays rendered in 8-bit arcade pixel art with real shot data and Quad-Box RedZone.
+          </p>
+        </a>
+
+        <a class="card" href="https://kanso-olive.vercel.app" target="_blank" rel="noopener noreferrer">
+          <div class="card-top">
+            <div class="card-title-wrap">
+              <span class="swatch" aria-hidden="true"></span>
+              <span class="card-title">Kanso</span>
+            </div>
+            <span class="card-arrow">↗</span>
+          </div>
+          <p class="card-desc">
+            Personal finance tracker for accounts, monthly budgets, credit card rewards, and investments.
+          </p>
+        </a>
+
+        <a class="card" href="https://jjan-seven.vercel.app" target="_blank" rel="noopener noreferrer">
+          <div class="card-top">
+            <div class="card-title-wrap">
+              <span class="swatch" aria-hidden="true"></span>
+              <span class="card-title">Jjan!</span>
+            </div>
+            <span class="card-arrow">↗</span>
+          </div>
+          <p class="card-desc">
+            Minimal social drink tracker with dual-camera check-ins, friends map, and cheers.
+          </p>
+        </a>
+
         <a class="card" href="mta.html">
           <div class="card-top">
             <div class="card-title-wrap">
