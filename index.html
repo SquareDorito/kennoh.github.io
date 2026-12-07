@@ -23,6 +23,9 @@
       --sticker-blue: #7dd3fc;
       --sticker-pink: #f9a8d4;
       --sticker-lavender: #c4b5fd;
+      --sticker-prev-bg: #e4e4e7;
+      --sticker-prev-ink: #52525b;
+      --sticker-prev-tag: rgba(24, 24, 27, 0.08);
     }
 
     @media (prefers-color-scheme: dark) {
@@ -39,6 +42,9 @@
         --sticker-blue: #38bdf8;
         --sticker-pink: #f472b6;
         --sticker-lavender: #a78bfa;
+        --sticker-prev-bg: #2c2c34;
+        --sticker-prev-ink: #a1a1aa;
+        --sticker-prev-tag: rgba(255, 255, 255, 0.08);
       }
     }
 
@@ -136,8 +142,17 @@
     }
 
     .s-now { background: var(--sticker-orange); transform: rotate(-1deg); }
-    .s-prev1 { background: var(--sticker-blue); transform: rotate(1.1deg); }
-    .s-prev2 { background: var(--sticker-lavender); transform: rotate(-0.8deg); }
+    .s-prev1,
+    .s-prev2 {
+      background: var(--sticker-prev-bg);
+      color: var(--sticker-prev-ink);
+    }
+    .s-prev1 .tag,
+    .s-prev2 .tag {
+      background: var(--sticker-prev-tag);
+    }
+    .s-prev1 { transform: rotate(1.1deg); }
+    .s-prev2 { transform: rotate(-0.8deg); }
     .s-run { background: var(--sticker-mint); transform: rotate(0.7deg); }
     .s-eat { background: var(--sticker-pink); transform: rotate(-1.1deg); }
 
